@@ -9,7 +9,7 @@ across 3 pages: Executive Overview, Product Analysis, Customer & Region.
 - Profit Margin
 - Sales Growth %
 - Regional Performance
-- Top 10 Products & Customers
+- Top 10 Products & Top 20 Customers
 
 ## Tools Used
 - Power BI Desktop
